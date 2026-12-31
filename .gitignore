@@ -1,0 +1,80 @@
+# Virtual environments and secrets
+.venv/
+.env/
+.env
+.env.*
+
+
+# Python caches and build artifacts
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+build/
+dist/
+*.egg-info/
+
+# Reproducible data, manifests, generated outputs, and notebooks
+/data/
+/runs/
+/logs/
+/reports/
+/notebooks/
+*.ipynb
+.ipynb_checkpoints/
+*.csv
+*.tsv
+*.parquet
+*.jsonl
+*.npz
+*.npy
+*.pkl
+*.pickle
+
+# Downloaded pretrained models and large model files
+/pretrained/
+*.pt
+*.pth
+*.bin
+*.safetensors
+*.ckpt
+*.onnx
+*.msgpack
+*.h5
+*.hdf5
+
+# Archives and compressed files
+*.zip
+*.tar
+*.tar.gz
+*.tar.bz2
+*.tgz
+*.rar
+*.7z
+*.gz
+*.bz2
+*.xz
+
+# Compiled binaries and extensions
+*.so
+*.pyd
+*.dll
+*.dylib
+*.exe
+
+# OS, editor, and agent metadata
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+/.agents/
+/.codex/
+
+# Logs and temporary files
+*.log
+*.tmp
+*.bak
