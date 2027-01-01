@@ -18,14 +18,11 @@ build/
 dist/
 *.egg-info/
 
-# Reproducible data, manifests, generated outputs, and notebooks
+# Reproducible data, manifests, generated outputs
 /data/
 /runs/
 /logs/
 /reports/
-/notebooks/
-*.ipynb
-.ipynb_checkpoints/
 *.csv
 *.tsv
 *.parquet
